@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "Rilis awal PayrollApp Desktop.",
+  "pub_date": "2026-12-04T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/obunkrizal/payroll-releases/releases/download/v0.1.0/PayrollApp_0.1.0_x64-setup.exe"
+    }
+  }
+}
